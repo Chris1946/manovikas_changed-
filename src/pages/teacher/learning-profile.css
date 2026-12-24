@@ -1,0 +1,80 @@
+.lp {
+  margin-bottom: 24px;
+}
+.lp h2,
+.lp h3 {
+  color: #285652;
+  margin: 0;
+}
+.lp p {
+  margin: 4px 0 0;
+  color: #506765;
+  font-size: 15px;
+  line-height: 1.55;
+}
+.lp-top,
+.lp-actions,
+.lp-confirm {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.lp-top {
+  justify-content: space-between;
+}
+.lp fieldset {
+  border: 0;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+.lp-info {
+  margin: 18px 0 0;
+  background: #edf7f5;
+  padding: 14px 18px;
+  border-radius: 12px;
+  line-height: 1.55;
+  color: #294d49;
+}
+.lp-section {
+  padding-top: 22px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.lp-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  column-gap: 18px;
+  margin-top: 14px;
+}
+.lp-fields .field {
+  min-width: 0;
+  justify-content: flex-end;
+}
+.lp-confirm {
+  margin: 20px 0;
+  flex-wrap: nowrap;
+  cursor: pointer;
+}
+.lp-confirm input {
+  width: 20px;
+  height: 20px;
+  accent-color: #296660;
+  flex: none;
+}
+.lp .btn-primary {
+  background: #296660;
+}
+.lp [role='alert'] {
+  color: #973d33;
+  margin-top: 12px;
+}
+.lp [role='status']:not(:empty) {
+  margin-top: 12px;
+  color: #226153;
+  font-weight: 700;
+}
+.lp textarea {
+  resize: vertical;
+}

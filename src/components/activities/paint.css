@@ -1,0 +1,68 @@
+.paint-studio {
+  width: min(100%, 980px);
+  margin: auto;
+  min-width: 0;
+}
+.paint-studio fieldset {
+  padding: 0;
+  border: 0;
+  min-width: 0;
+  margin: 0;
+}
+.paint-studio fieldset div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin: 0 0 10px;
+}
+.paint-studio fieldset :is(button, select, input[type='color']) {
+  border-radius: 10px;
+  border: 1px solid #97b9af;
+  color: #143f3a;
+  background: #fff;
+  min-height: 41px;
+  min-width: 41px;
+  padding: 5px 10px;
+  font: 600 16px system-ui;
+  cursor: pointer;
+}
+.paint-studio fieldset button[aria-pressed='true'] {
+  background: #13594f;
+  color: #fff;
+  outline: 2px solid #194b44;
+  outline-offset: 1px;
+}
+.paint-studio fieldset button.ink {
+  border: 1px solid #53746d;
+  border-radius: 50%;
+  text-shadow: 0 1px 3px #111;
+  color: white;
+  font-size: 20px;
+}
+.paint-studio fieldset button:disabled {
+  opacity: 0.45;
+}
+.paint-studio fieldset input[type='range'] {
+  width: 100px;
+  accent-color: #126457;
+}
+.paint-studio canvas.draw-canvas {
+  display: block;
+  background: white;
+  width: 100%;
+  max-width: 102vh;
+  height: auto !important;
+  aspect-ratio: 2/1;
+  margin: auto;
+  touch-action: none;
+  cursor: crosshair;
+  border: none;
+  border-radius: 8px;
+  outline: 2px solid #739a92;
+}
+.paint-studio.spacious fieldset button {
+  min-width: 54px;
+  min-height: 54px;
+}

@@ -1,0 +1,46 @@
+.voice-lab summary {
+  cursor: pointer;
+  font-weight: 650;
+  padding: 10px 0;
+}
+.voice-lab > summary {
+  font-size: 1.1rem;
+}
+.voice-lab p {
+  margin: 10px 0;
+  line-height: 1.5;
+}
+.voice-lab select {
+  display: block;
+  max-width: 100%;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #9abbb4;
+  border-radius: 10px;
+  background: white;
+  color: #173936;
+}
+.voice-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+.voice-pair section {
+  padding: 16px;
+  background: #eff7f5;
+  color: #183d38;
+  border-radius: 16px;
+}
+.voice-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 16px 0;
+}
+.voice-lab input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+}

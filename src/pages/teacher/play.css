@@ -1,0 +1,179 @@
+.lesson-player main:has(.play-board) {
+  padding: clamp(10px, 2vw, 24px);
+  gap: 12px;
+}
+.play-board {
+  width: 100%;
+}
+.play-board h1 {
+  font-size: clamp(22px, 2.2vw, 31px);
+  margin: 0 auto 14px;
+}
+.p-stage {
+  display: grid;
+  place-items: center;
+  min-height: 100px;
+  border-radius: 21px;
+  background: #e6f4f0;
+  overflow: hidden;
+}
+.p-stage > svg,
+.p-scale {
+  width: min(100%, 375px);
+  display: block;
+}
+.p-scale {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  font-size: 22px;
+  padding-bottom: 10px;
+}
+.p-scale svg {
+  grid-column: span 2;
+}
+.p-world {
+  width: 100%;
+  position: relative;
+}
+.p-world svg {
+  width: 100%;
+  height: clamp(145px, 22vh, 215px);
+  display: block;
+}
+.p-world span {
+  position: absolute;
+  bottom: 11%;
+  font-size: clamp(33px, 6vw, 66px);
+}
+.p-subject {
+  padding: 16px;
+  font-size: clamp(24px, 3vw, 40px);
+}
+.p-pieces,
+.p-track,
+.p-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+.p-track span {
+  font-weight: 700;
+  font-size: 18px;
+  background: #fff1d6;
+  color: #583704;
+  border-radius: 12px;
+  padding: 7px 14px;
+}
+.p-pieces button {
+  font-size: clamp(21px, 2.2vw, 29px);
+  min-height: 82px;
+  flex: 1 1 122px;
+  max-width: 285px;
+  border: 2px solid #83b6a9;
+  box-shadow: 0 4px #d6e7df;
+}
+.p-pieces button:active {
+  box-shadow: none;
+}
+.p-pieces b {
+  font-size: 44px;
+}
+.play-board [data-guide='true'] {
+  outline: 4px dashed #915106;
+  outline-offset: 2px;
+}
+.play-board [role='status'] {
+  font-weight: bold;
+  color: #814504;
+}
+.p-eggs,
+.p-relay,
+.p-birds {
+  font-size: clamp(24px, 4vw, 40px);
+  padding: 8px;
+}
+.p-eggs span {
+  display: inline-block;
+  background: #fff7de;
+  margin: 2px;
+  border-radius: 35%;
+  width: 1.25em;
+}
+.p-relay span {
+  margin: 0 10px;
+}
+.p-leaf .p-leaf {
+  background: #487944;
+  border-radius: 90% 6% 90% 6%;
+  width: 85%;
+  min-height: 133px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(34px, 6vw, 62px);
+}
+.p-stage.p-leaf,
+.p-stage.p-relay,
+.p-stage.p-birds {
+  background: #ebf4e5;
+  width: 100%;
+  border-radius: 20px;
+  display: grid;
+  padding: 10px;
+}
+.p-triangle {
+  position: relative;
+  width: min(100%, 420px);
+  height: 245px;
+}
+.p-triangle svg {
+  width: 100%;
+  height: 100%;
+}
+.p-triangle button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  font-size: 23px;
+}
+.p-code {
+  padding: 10px;
+}
+.quiet .p-stage,
+.quiet .p-track span {
+  background: white;
+  color: black;
+  border: 2px solid black;
+}
+.p-actions button {
+  font-size: 16px;
+}
+.lesson-player .play-board h1 {
+  margin: 0 auto 14px;
+  font-size: clamp(22px, 2.2vw, 31px);
+}
+.p-model {
+  display: flex;
+  gap: 22px;
+  background: white;
+  padding: 2px 20px;
+  margin: 12px auto 0;
+  border-radius: 16px;
+  font-size: 30px;
+  line-height: 1.4;
+}
+.p-pack {
+  background: #fffefa;
+  color: #213f53;
+  box-shadow: 0 5px #cbd9de;
+  margin: 18px;
+  padding: 14px 24px;
+  border-radius: 6px;
+  border-block: 7px solid #28689a;
+}
+.p-pack strong,
+.p-pack b {
+  font-size: 25px;
+}

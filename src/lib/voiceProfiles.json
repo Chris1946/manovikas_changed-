@@ -1,0 +1,16 @@
+{
+  "meera": {
+    "clips": 36,
+    "pitchHz": 240,
+    "rmsDb": -18.4,
+    "pauseMs": 360,
+    "wpm": 105.4
+  },
+  "arjun": {
+    "clips": 36,
+    "pitchHz": 135.2,
+    "rmsDb": -18.1,
+    "pauseMs": 260,
+    "wpm": 85.8
+  }
+}

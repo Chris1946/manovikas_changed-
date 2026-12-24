@@ -1,0 +1,52 @@
+.access-trial {
+  width: 100%;
+  text-align: center;
+}
+.access-trial[data-size='LARGE'] {
+  --access-size: 148px;
+}
+.access-trial[data-size='EXTRA_LARGE'] {
+  --access-size: 176px;
+}
+.access-trial[data-size]
+  :is(.choice-btn, .match-item, .big-target, .order-chip) {
+  min-height: var(--access-size);
+  min-width: min(100%, var(--access-size));
+  padding: 22px;
+}
+.access-trial[data-size] .choice-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 22px;
+}
+.access-trial[data-calm='true'] * {
+  animation: none !important;
+  transition: none !important;
+  transform: none !important;
+}
+.access-example {
+  background: #edf7f5;
+  padding: 12px;
+  border-radius: 12px;
+  margin: 12px auto;
+}
+.access-example span {
+  display: inline-block;
+  padding: 6px 14px;
+  background: white;
+  border: 2px dashed #35776f;
+  border-radius: 10px;
+}
+.access-trial > .btn {
+  margin: 0 0 16px;
+}
+.access-trial[data-size] .big-target {
+  min-height: calc(var(--access-size) + 66px);
+  width: min(450px, 100%);
+}
+.access-trial[data-size] .match-grid {
+  gap: 12px;
+}
+.access-trial[data-size] .match-item {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

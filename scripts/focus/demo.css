@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+}
+.mv dialog {
+  color: var(--ink);
+  border: none;
+  border-radius: 26px;
+  padding: 30px;
+  width: min(90%, 440px);
+  text-align: center;
+}
+.mv dialog::backdrop {
+  background: #15393566;
+}
+.mv dialog h2 {
+  margin: 0;
+}
+.mv dialog label,
+.mv dialog input {
+  display: block;
+  width: 100%;
+  margin: 22px auto;
+  accent-color: var(--accent);
+}
+.mv dialog > button {
+  margin: auto;
+}
+.mv .colour-choice {
+  font-size: 0 !important;
+}
+.mv .colour-choice .choice-ml {
+  font-size: 18px;
+}

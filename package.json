@@ -1,0 +1,71 @@
+{
+  "name": "manovikas",
+  "version": "0.1.0",
+  "description": "Manovikas - Child-friendly learning and individual assessment desktop application",
+  "main": "dist-electron/main.js",
+  "author": "Manovikas Special School",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "preview:focus": "node scripts/focus/build.mjs",
+    "verify:all": "npm run typecheck && npm run test:engine && npm run build && node scripts/demo-baseline.mjs && node scripts/adjustment-preview/build.mjs",
+    "dev": "concurrently -k \"vite\" \"npm:dev:electron\"",
+    "dev:web": "vite --open",
+    "build:web": "vite build",
+    "rag:vectorize": "node scripts/vectorize.mjs",
+    "test:engine": "node scripts/test-learning-engine.mjs",
+    "dev:electron": "wait-on tcp:5173 && tsc -p tsconfig.electron.json && electron .",
+    "build": "tsc -p tsconfig.electron.json && vite build",
+    "start": "electron .",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.electron.json --noEmit",
+    "pack": "npm run build && electron-builder --dir",
+    "dist": "npm run build && electron-builder"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.5.0",
+    "docx": "^9.5.1",
+    "framer-motion": "^12.6.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.5.0",
+    "sql.js": "^1.13.0",
+    "uuid": "^11.1.0",
+    "espeak-ng": "1.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@types/sql.js": "^1.4.9",
+    "@types/uuid": "^10.0.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "concurrently": "^9.1.2",
+    "electron": "^35.7.5",
+    "electron-builder": "^26.0.12",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.2",
+    "wait-on": "^8.0.3"
+  },
+  "build": {
+    "appId": "org.manovikas.assessment",
+    "productName": "Manovikas",
+    "files": [
+      "dist/**",
+      "dist-electron/**",
+      "package.json"
+    ],
+    "directories": {
+      "buildResources": "build"
+    },
+    "mac": {"extendInfo":{"NSCameraUsageDescription":"Observe head movement locally during authorised learning sessions. No video is saved."}},
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

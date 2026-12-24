@@ -1,0 +1,1548 @@
+[
+  {
+    "id": "M01A01",
+    "moduleId": 1,
+    "titleMl": "മണിയന്റെ യാത്ര",
+    "titleEn": "Maniyan’s journey",
+    "hours": 6,
+    "first": 10,
+    "last": 19,
+    "skill": "word",
+    "objectiveMl": "വളർത്തുമൃഗങ്ങളുടെ പേരുകൾ വായിക്കുക",
+    "objectiveEn": "Read domestic animal names",
+    "steps": [
+      "പൂച്ചയുടെ പാവയെ പരിചയപ്പെടുത്തുക",
+      "കഥയിലെ മൃഗങ്ങളുടെ പേരുകൾ വായിക്കുക",
+      "ഒരു ചിത്രം തിരഞ്ഞെടുത്ത് അതിന്റെ പേര് എഴുതുകയോ ടൈപ്പ് ചെയ്യുകയോ ചെയ്യുക",
+      "വാക്കുകാർഡുകൾ ചേർത്ത് മണിയന്റെ യാത്രയെക്കുറിച്ച് ഒരു വാക്യം ഉണ്ടാക്കുക"
+    ],
+    "materials": [
+      "പാവ",
+      "പേപ്പർ",
+      "പെൻസിൽ",
+      "ബോർഡ്",
+      "ചോക്ക്",
+      "ക്രയോൺ"
+    ],
+    "criterion": "Matches a printed name to an animal without hearing the name.",
+    "transfer": "Read a label on a new animal card.",
+    "followUpMl": "വീട്ടിൽ വളർത്തുന്നവയെയും മറ്റു ജീവികളെയും താരതമ്യം ചെയ്യുക",
+    "familyMl": "വാസസ്ഥലങ്ങളുടെ ചിത്രങ്ങൾ ചേർത്ത് ആൽബം തയ്യാറാക്കുക",
+    "objectiveBullet": 1,
+    "bulletCount": 4,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 2,
+        "skill": "word",
+        "objectiveMl": "വളർത്തുമൃഗങ്ങളുടെ പേരുകൾ എഴുതുക",
+        "objectiveEn": "Write animal names",
+        "criterion": "Writes or types a familiar animal name from a picture.",
+        "transfer": "Label another classroom picture."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 3,
+        "skill": "communication",
+        "objectiveMl": "വളർത്തുമൃഗങ്ങളുടെ പ്രയോജനം വിവരിക്കുക",
+        "objectiveEn": "Explain how a domestic animal helps",
+        "criterion": "Gives one example and records it in words or symbols.",
+        "transfer": "Describe an animal seen near home."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 4,
+        "skill": "sequence",
+        "objectiveMl": "വാക്കുകൾ ചേർത്ത് വാക്യം ഉണ്ടാക്കുക",
+        "objectiveEn": "Build a sentence",
+        "criterion": "Combines words to describe a story event.",
+        "transfer": "Make a sentence about another character."
+      }
+    ]
+  },
+  {
+    "id": "M01A02",
+    "moduleId": 1,
+    "titleMl": "ഞാനാരെന്ന് പറയാമോ",
+    "titleEn": "Guess who I am",
+    "hours": 7,
+    "first": 19,
+    "last": 24,
+    "skill": "classification",
+    "objectiveMl": "ജീവികളെ തരംതിരിക്കുക",
+    "objectiveEn": "Classify animals using their characteristics",
+    "steps": [
+      "മൃഗങ്ങളുടെ സവിശേഷതകൾ വിവരിക്കുക",
+      "സമാന സ്വഭാവമുള്ളവയെ കൂട്ടങ്ങളാക്കുക",
+      "പേര് പറയാതെ ഒരു മൃഗത്തെക്കുറിച്ച് സൂചന നൽകുക",
+      "കൂട്ടുകാരൻ കണ്ടെത്തിയ ജീവിയെക്കുറിച്ച് പാട്ടിന് ഒരു വരി ചേർക്കുക"
+    ],
+    "materials": [
+      "ചാർട്ട്",
+      "പേപ്പർ",
+      "പേന",
+      "കാടിന്റെ ദൃശ്യങ്ങൾ"
+    ],
+    "criterion": "Groups animals by one named characteristic.",
+    "transfer": "Group unfamiliar animal photos.",
+    "followUpMl": "വന്യജീവികളുടെ പേരും പ്രത്യേകതയും രേഖപ്പെടുത്തുക",
+    "familyMl": "ഇര തേടുന്ന രീതികളെക്കുറിച്ച് കുറിപ്പ് തയ്യാറാക്കുക",
+    "objectiveBullet": 3,
+    "bulletCount": 3,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 1,
+        "skill": "creative",
+        "objectiveMl": "പാട്ടിന് വരി ചേർക്കുക",
+        "objectiveEn": "Extend an animal song",
+        "criterion": "Contributes a new line related to the animal.",
+        "transfer": "Create a line for a different animal."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 2,
+        "skill": "communication",
+        "objectiveMl": "ജീവിയുടെ സവിശേഷതകൾ സൂചനയായി നൽകുക",
+        "objectiveEn": "Describe an animal through clues",
+        "criterion": "Provides a distinctive clue without naming the animal.",
+        "transfer": "Give a peer a new guessing clue."
+      }
+    ]
+  },
+  {
+    "id": "M01A03",
+    "moduleId": 1,
+    "titleMl": "ഇഴഞ്ഞ് ഇഴഞ്ഞ്",
+    "titleEn": "Crawling along",
+    "hours": 7,
+    "first": 25,
+    "last": 30,
+    "skill": "vocabulary",
+    "objectiveMl": "ഉരഗങ്ങളുടെ സവിശേഷതകൾ പറയുക",
+    "objectiveEn": "Describe a reptile",
+    "steps": [
+      "പാവനാടകം അവതരിപ്പിക്കുക",
+      "ഉരഗത്തിന്റെ പ്രത്യേകത വിവരിക്കുക",
+      "പാമ്പിന്റെയും മുതലയുടെയും പാവകൾ താരതമ്യം ചെയ്യുക",
+      "ഒരു പാവ തിരഞ്ഞെടുത്ത് ചെറിയ സംഭാഷണത്തിൽ പങ്കുചേരുക"
+    ],
+    "materials": [
+      "പാവകൾ",
+      "ചായം",
+      "പാമ്പിന്റെ പാവ",
+      "മുതലയുടെ പാവ"
+    ],
+    "criterion": "Indicates one feature of a reptile.",
+    "transfer": "Describe a reptile in a picture book.",
+    "followUpMl": "ഉരഗങ്ങളുടെ ചിത്രങ്ങൾ ചേർത്ത് ആൽബം ഉണ്ടാക്കുക",
+    "familyMl": "ചിത്രങ്ങളിൽ നിന്ന് അവയുടെ വാസസ്ഥലം രേഖപ്പെടുത്തുക",
+    "objectiveBullet": 3,
+    "bulletCount": 3,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 1,
+        "skill": "creative",
+        "objectiveMl": "പാവനാടകം അവതരിപ്പിക്കുക",
+        "objectiveEn": "Perform a puppet scene",
+        "criterion": "Moves a puppet or supplies a line at the chosen point.",
+        "transfer": "Retell another scene with a partner."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 2,
+        "skill": "vocabulary",
+        "objectiveMl": "ഉരഗങ്ങളുടെ പേരുകൾ തിരിച്ചറിയുക",
+        "objectiveEn": "Identify reptiles by name",
+        "criterion": "Names or selects the symbol for a pictured reptile.",
+        "transfer": "Identify it in a different book."
+      }
+    ]
+  },
+  {
+    "id": "M01A04",
+    "moduleId": 1,
+    "titleMl": "പാറിപ്പറക്കാം മൂളിപ്പറക്കാം",
+    "titleEn": "Flying and humming",
+    "hours": 6,
+    "first": 31,
+    "last": 36,
+    "skill": "sequence",
+    "objectiveMl": "പൂമ്പാറ്റയുടെ ജീവിതചക്രം തിരിച്ചറിയുക",
+    "objectiveEn": "Identify the butterfly life cycle",
+    "steps": [
+      "ഷഡ്പദങ്ങളുടെ ചിത്രങ്ങൾ കാണിക്കുക",
+      "പൂമ്പാറ്റയുടെ ജീവിതഘട്ടങ്ങൾ ക്രമത്തിൽ കാണിക്കുക",
+      "പാട്ട് കേട്ട് ഇഷ്ടമുള്ള ഭാഗം ആവർത്തിക്കുക",
+      "ചിത്രകാർഡുകളിൽ നിന്ന് ഒരു ഷഡ്പദത്തെ കണ്ടെത്തി പേരെഴുതുക"
+    ],
+    "materials": [
+      "ചിത്രകാർഡുകൾ",
+      "ചാർട്ട്",
+      "എഴുത്തുകാരുടെ ചിത്രങ്ങൾ",
+      "തുണി"
+    ],
+    "criterion": "Arranges butterfly life stages in order.",
+    "transfer": "Find one stage in a garden photograph.",
+    "followUpMl": "ഷഡ്പദങ്ങളെക്കുറിച്ച് കുറിപ്പ് തയ്യാറാക്കുക",
+    "familyMl": "ഷഡ്പദങ്ങളുടെ ചിത്രങ്ങൾ ശേഖരിക്കുക",
+    "objectiveBullet": 4,
+    "bulletCount": 4,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 1,
+        "skill": "matching",
+        "objectiveMl": "എഴുത്തുകാരെ പരിചയപ്പെടുക",
+        "objectiveEn": "Recognise the featured writers",
+        "criterion": "Pairs a familiar writer with a portrait or work.",
+        "transfer": "Locate the writer on a book cover."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 2,
+        "skill": "creative",
+        "objectiveMl": "പാട്ടിൽ പങ്കുചേരുക",
+        "objectiveEn": "Participate in the song",
+        "criterion": "Joins a chosen line using voice, rhythm or signs.",
+        "transfer": "Repeat a phrase in a group song."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 3,
+        "skill": "vocabulary",
+        "objectiveMl": "ഷഡ്പദങ്ങളെ തിരിച്ചറിഞ്ഞ് പേരെഴുതുക",
+        "objectiveEn": "Identify and label insects",
+        "criterion": "Identifies an insect and produces its written name with a chosen input method.",
+        "transfer": "Label another insect picture."
+      }
+    ]
+  },
+  {
+    "id": "M01A05",
+    "moduleId": 1,
+    "titleMl": "നീന്തിത്തുടിക്കാം",
+    "titleEn": "Let’s swim",
+    "hours": 8,
+    "first": 37,
+    "last": 41,
+    "skill": "communication",
+    "objectiveMl": "യാത്രാവിശേഷങ്ങൾ പങ്കുവയ്ക്കുക",
+    "objectiveEn": "Share a travel experience",
+    "steps": [
+      "ജലജീവികളുടെ മാതൃകകൾ കാണിക്കുക",
+      "യാത്രയിൽ കണ്ട ഒരു കാര്യം പങ്കുവയ്ക്കുക",
+      "പെട്ടിയിൽ നിന്ന് ഒരു ജലജീവിയുടെ മാതൃക തിരഞ്ഞെടുക്കുക",
+      "അത് അടുത്തതായി എന്ത് ചെയ്യുമെന്ന് സങ്കൽപ്പിച്ച് പങ്കുവയ്ക്കുക"
+    ],
+    "materials": [
+      "ജലജീവികളുടെ മാതൃകകൾ",
+      "നീലപ്പെട്ടി",
+      "പേപ്പർ",
+      "പേന",
+      "സ്കൂൾ ബസിന്റെ ചിത്രം"
+    ],
+    "criterion": "Communicates one remembered detail of a trip.",
+    "transfer": "Share an outing with a classmate.",
+    "followUpMl": "ജലജീവി പ്രദർശനത്തെക്കുറിച്ച് ഡയറി എഴുതുക",
+    "familyMl": "കരയിലും വെള്ളത്തിലും ജീവിക്കുന്നവയുടെ സവിശേഷതകൾ കണ്ടെത്തുക",
+    "objectiveBullet": 1,
+    "bulletCount": 3,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 2,
+        "skill": "communication",
+        "objectiveMl": "യാത്രയിലെ അനുഭവവും വികാരവും പങ്കിടുക",
+        "objectiveEn": "Express a feeling about a trip",
+        "criterion": "Communicates a self-chosen feeling or reaction to one event.",
+        "transfer": "Share a reaction to another outing."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 3,
+        "skill": "creative",
+        "objectiveMl": "നിരീക്ഷിച്ച കാര്യത്തിൽ നിന്ന് കഥ സങ്കൽപ്പിക്കുക",
+        "objectiveEn": "Use observation and imagination",
+        "criterion": "Identifies a visible detail and imagines what might happen next.",
+        "transfer": "Invent an ending for another picture."
+      }
+    ]
+  },
+  {
+    "id": "M02A01",
+    "moduleId": 2,
+    "titleMl": "ജീവികളും പ്രത്യേകതകളും",
+    "titleEn": "Animals and their features",
+    "hours": 5,
+    "first": 43,
+    "last": 48,
+    "skill": "matching",
+    "objectiveMl": "ജീവികളുടെ വാസസ്ഥലം തിരിച്ചറിയുക",
+    "objectiveEn": "Identify animal habitats",
+    "steps": [
+      "ജീവികളെ നിരീക്ഷിക്കുക",
+      "ജീവിയെ അതിന്റെ വാസസ്ഥലവുമായി ചേർക്കുക",
+      "മത്സ്യത്തിന്റെ ചിത്രത്തിൽ ചിറകുകൾ കാണിക്കുക",
+      "വ്യത്യസ്ത പ്രദേശങ്ങളിലെ ജീവികളുടെ പ്രത്യേകതകൾ പട്ടികയിൽ ചേർക്കുക"
+    ],
+    "materials": [
+      "ചാർട്ട്",
+      "മാർക്കർ",
+      "നോട്ടുബുക്ക്",
+      "മത്സ്യത്തിന്റെ ചിത്രം"
+    ],
+    "criterion": "Links an animal to a suitable habitat.",
+    "transfer": "Identify where a local animal lives.",
+    "followUpMl": "ശരീരഘടന എങ്ങനെ സഹായിക്കുന്നു എന്ന് വിവരിക്കുക",
+    "familyMl": "ജീവികളുടെയും വീടുകളുടെയും ചിത്രങ്ങൾ ചേർക്കുക",
+    "objectiveBullet": 1,
+    "bulletCount": 5,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 2,
+        "skill": "matching",
+        "objectiveMl": "ശരീരഘടനയും പരിസരവും ബന്ധിപ്പിക്കുക",
+        "objectiveEn": "Connect a feature to its function",
+        "criterion": "Links one body feature to a use in its habitat.",
+        "transfer": "Explain a feature of a different animal."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 3,
+        "skill": "visual",
+        "objectiveMl": "ജീവികളുടെ ശരീരഘടന താരതമ്യം ചെയ്യുക",
+        "objectiveEn": "Compare animals across habitats",
+        "criterion": "Points out one difference between animals living in different places.",
+        "transfer": "Compare two new photographs."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 4,
+        "skill": "problem",
+        "objectiveMl": "മത്സ്യത്തിന്റെ ചിറകും ചെകിളയും എങ്ങനെ സഹായിക്കുന്നു എന്ന് പറയുക",
+        "objectiveEn": "Explain fish adaptations",
+        "criterion": "Associates fins with movement and gills with breathing.",
+        "transfer": "Indicate the corresponding parts on a model."
+      },
+      {
+        "suffix": "O05",
+        "objectiveBullet": 5,
+        "skill": "classification",
+        "objectiveMl": "പ്രദേശമനുസരിച്ച് സവിശേഷതകൾ പട്ടികപ്പെടുത്തുക",
+        "objectiveEn": "Tabulate features by region",
+        "criterion": "Adds a feature to a desert or cold-region animal chart.",
+        "transfer": "Add a new animal to the chart."
+      }
+    ]
+  },
+  {
+    "id": "M02A02",
+    "moduleId": 2,
+    "titleMl": "ആവാസവ്യവസ്ഥ",
+    "titleEn": "Ecosystems",
+    "hours": 4,
+    "first": 49,
+    "last": 53,
+    "skill": "communication",
+    "objectiveMl": "പരസ്പരാശ്രയത്വം തിരിച്ചറിയുക",
+    "objectiveEn": "Describe dependence within an ecosystem",
+    "steps": [
+      "മരത്തിൽ കാണുന്ന ജീവികളെ കണ്ടെത്തുക",
+      "മരം അവയ്ക്ക് നൽകുന്ന സഹായം വിവരിക്കുക",
+      "മരം, കുളം, വയൽ എന്നിവയിലെ ജീവികളുടെ പട്ടിക തയ്യാറാക്കുക",
+      "ജലം ഇല്ലാതായാൽ എന്തു സംഭവിക്കുമെന്ന് ചർച്ച ചെയ്യുക"
+    ],
+    "materials": [
+      "മരത്തിന്റെ ചിത്രം",
+      "ജീവികളുടെ ചിത്രങ്ങൾ",
+      "കുളത്തിന്റെ ചിത്രം"
+    ],
+    "criterion": "Shows how one creature depends on a tree.",
+    "transfer": "Find a similar relationship near school.",
+    "followUpMl": "പരിസ്ഥിതി സംരക്ഷണ സന്ദേശം തയ്യാറാക്കുക",
+    "familyMl": "വീട്ടിൽ ഒരു തൈ നട്ടു വളർച്ച നിരീക്ഷിക്കുക",
+    "objectiveBullet": 2,
+    "bulletCount": 4,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 1,
+        "skill": "vocabulary",
+        "objectiveMl": "ആവാസവ്യവസ്ഥ വിവരിക്കുക",
+        "objectiveEn": "Describe an ecosystem",
+        "criterion": "Shows living things and their surroundings as parts of one system.",
+        "transfer": "Describe the school garden."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 2,
+        "skill": "matching",
+        "objectiveMl": "ജീവികളും ജലം പോലുള്ള ഘടകങ്ങളും ബന്ധിപ്പിക്കുക",
+        "objectiveEn": "Connect living and nonliving elements",
+        "criterion": "Indicates how an organism uses soil, sunlight or water.",
+        "transfer": "Find a similar link in a pond."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 3,
+        "skill": "classification",
+        "objectiveMl": "കണ്ട ജീവികളെ പട്ടികപ്പെടുത്തുക",
+        "objectiveEn": "List organisms by habitat",
+        "criterion": "Records a creature observed at a tree, pond or field under its habitat.",
+        "transfer": "Add an observation from home."
+      },
+      {
+        "suffix": "O05",
+        "objectiveBullet": 4,
+        "skill": "problem",
+        "objectiveMl": "ആവാസനാശത്തിന്റെ ഫലം തിരിച്ചറിയുക",
+        "objectiveEn": "Explain habitat loss and protection",
+        "criterion": "Connects a change to its effect and proposes one protective action.",
+        "transfer": "Discuss another local change."
+      }
+    ]
+  },
+  {
+    "id": "M02A03",
+    "moduleId": 2,
+    "titleMl": "വന്യജീവികളെ അടുത്തറിയാം",
+    "titleEn": "Discover wildlife",
+    "hours": 5,
+    "first": 53,
+    "last": 58,
+    "skill": "classification",
+    "objectiveMl": "വന്യജീവികളുടെ ഭക്ഷണരീതി തിരിച്ചറിയുക",
+    "objectiveEn": "Identify wildlife feeding habits",
+    "steps": [
+      "വന്യജീവികളുടെ ചിത്രങ്ങൾ കാണുക",
+      "അവയുടെ ഭക്ഷണരീതികൾ താരതമ്യം ചെയ്യുക",
+      "ചിത്രകാർഡുകൾ വാസസ്ഥലമനുസരിച്ച് ക്രമീകരിക്കുക",
+      "മൃഗങ്ങളെ സംരക്ഷിക്കാൻ ഒരു വഴി നിർദേശിക്കുക"
+    ],
+    "materials": [
+      "നോട്ടുബുക്ക്",
+      "ചിത്രങ്ങൾ",
+      "പേന",
+      "പ്ലക്കാർഡുകൾ"
+    ],
+    "criterion": "Identifies a food eaten by a particular animal.",
+    "transfer": "Choose a matching food from new picture cards.",
+    "followUpMl": "മൃഗശാലാ സന്ദർശനത്തെക്കുറിച്ച് കുറിപ്പ് തയ്യാറാക്കുക",
+    "familyMl": "മൃഗങ്ങളെ കൂട്ടിലടയ്ക്കുന്നതിനെക്കുറിച്ച് ചർച്ച ചെയ്യുക",
+    "objectiveBullet": 2,
+    "bulletCount": 3,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 1,
+        "skill": "visual",
+        "objectiveMl": "വന്യജീവികളുടെ വൈവിധ്യം തിരിച്ചറിയുക",
+        "objectiveEn": "Recognise wildlife diversity",
+        "criterion": "Distinguishes two wild animals by an observable feature.",
+        "transfer": "Identify another pair during a visit."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 2,
+        "skill": "matching",
+        "objectiveMl": "വന്യജീവിയുടെ വാസസ്ഥലം കണ്ടെത്തുക",
+        "objectiveEn": "Match wildlife to habitats",
+        "criterion": "Pairs an animal with a suitable habitat.",
+        "transfer": "Locate that habitat in another scene."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 3,
+        "skill": "communication",
+        "objectiveMl": "മൃഗങ്ങളുടെ സംരക്ഷണവും അവകാശങ്ങളും ചർച്ച ചെയ്യുക",
+        "objectiveEn": "Discuss animal welfare",
+        "criterion": "Gives a reason for protecting an animal or its habitat.",
+        "transfer": "Contribute a point to a classroom debate."
+      }
+    ]
+  },
+  {
+    "id": "M03A01",
+    "moduleId": 3,
+    "titleMl": "ആകൃതിയും അറിവും",
+    "titleEn": "Exploring shapes",
+    "hours": 9,
+    "first": 60,
+    "last": 65,
+    "skill": "shape",
+    "objectiveMl": "ജ്യാമിതീയ രൂപങ്ങൾ തിരിച്ചറിയുക",
+    "objectiveEn": "Recognise geometric shapes",
+    "steps": [
+      "കടലാസിൽ രൂപങ്ങൾ ഉണ്ടാക്കുക",
+      "ചുറ്റുപാടിൽ അതേ രൂപം കണ്ടെത്തുക",
+      "കടലാസ് രൂപത്തിന്റെ വശങ്ങളും മൂലകളും എണ്ണുക",
+      "സ്കെയിൽ ഉപയോഗിച്ച് രണ്ട് വശങ്ങളുടെ നീളം താരതമ്യം ചെയ്യുക"
+    ],
+    "materials": [
+      "നിറക്കടലാസ്",
+      "പെൻസിൽ",
+      "ഈർക്കിൽ",
+      "സ്കെയിൽ",
+      "ചോക്ക്"
+    ],
+    "criterion": "Locates a circle, quadrilateral or triangle in an object.",
+    "transfer": "Find a circle in the classroom.",
+    "followUpMl": "വരച്ച രൂപങ്ങളുടെ വശങ്ങൾ അടയാളപ്പെടുത്തുക",
+    "familyMl": "ഭക്ഷണപദാർത്ഥങ്ങളിൽ രൂപങ്ങൾ കണ്ടെത്തുക",
+    "objectiveBullet": 1,
+    "bulletCount": 4,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 2,
+        "skill": "shape",
+        "objectiveMl": "നിർമിതികളിലെ രൂപങ്ങൾ കണ്ടെത്തുക",
+        "objectiveEn": "Find shapes in structures",
+        "criterion": "Traces a familiar shape within a larger design.",
+        "transfer": "Locate one on a building."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 3,
+        "skill": "count",
+        "objectiveMl": "നാല് വശങ്ങളും മൂലകളും എണ്ണുക",
+        "objectiveEn": "Count sides and corners",
+        "criterion": "Indicates four sides and four corners of a quadrilateral.",
+        "transfer": "Check a different four-sided card."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 4,
+        "skill": "quantity",
+        "objectiveMl": "സ്കെയിൽ ഉപയോഗിച്ച് വശങ്ങൾ അളക്കുക",
+        "objectiveEn": "Measure and compare sides",
+        "criterion": "Aligns a ruler and reports side lengths of a rectangle or square.",
+        "transfer": "Measure a notebook edge."
+      }
+    ]
+  },
+  {
+    "id": "M03A02",
+    "moduleId": 3,
+    "titleMl": "അളവിലെ കളികൾ",
+    "titleEn": "Measurement games",
+    "hours": 10,
+    "first": 66,
+    "last": 74,
+    "skill": "quantity",
+    "objectiveMl": "അളവുകൾ ഉപയോഗിക്കുക",
+    "objectiveEn": "Use metric measurements",
+    "steps": [
+      "വസ്തുക്കളുടെ ഭാരം അളക്കുക",
+      "അളവുകൾ താരതമ്യം ചെയ്യുക",
+      "രണ്ട് വസ്തുക്കളുടെ ആകെ ഭാരം കണ്ടെത്തുക",
+      "സ്ഥാനവില അനുസരിച്ച് അക്കങ്ങൾ നിരത്തി വ്യത്യാസം കണ്ടെത്തുക"
+    ],
+    "materials": [
+      "തൂക്കയന്ത്രം",
+      "പേപ്പർ",
+      "പെൻസിൽ"
+    ],
+    "criterion": "Compares two measured weights using the same unit.",
+    "transfer": "Compare two labelled packages.",
+    "followUpMl": "ഗുണനത്തിന്റെ അഭ്യാസങ്ങൾ ചെയ്യുക",
+    "familyMl": "പാത്രത്തിലെ വെള്ളം എത്ര ലിറ്റർ എന്ന് കണ്ടെത്തുക",
+    "objectiveBullet": 1,
+    "bulletCount": 4,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 2,
+        "skill": "problem",
+        "objectiveMl": "ദൈനംദിന പ്രശ്നങ്ങളിൽ ഗുണനം ഉപയോഗിക്കുക",
+        "objectiveEn": "Solve a practical multiplication problem",
+        "criterion": "Finds the total for several equal quantities.",
+        "transfer": "Calculate the total in identical packets."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 3,
+        "skill": "problem",
+        "objectiveMl": "കൂട്ടലും കുറയ്ക്കലും ഘട്ടങ്ങളായി ചെയ്യുക",
+        "objectiveEn": "Show addition and subtraction steps",
+        "criterion": "Shows the steps for finding a total or remainder.",
+        "transfer": "Work out a new shopping example."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 4,
+        "skill": "spatial",
+        "objectiveMl": "സ്ഥാനവില അനുസരിച്ച് അക്കങ്ങൾ ക്രമീകരിക്കുക",
+        "objectiveEn": "Use place value in calculations",
+        "criterion": "Aligns tens and ones before adding or subtracting.",
+        "transfer": "Arrange another pair of numbers."
+      }
+    ]
+  },
+  {
+    "id": "M03A03",
+    "moduleId": 3,
+    "titleMl": "ഗുണന രസം",
+    "titleEn": "Fun with multiplication",
+    "hours": 6,
+    "first": 75,
+    "last": 79,
+    "skill": "count",
+    "objectiveMl": "ആവർത്തിച്ചുള്ള കൂട്ടൽ തിരിച്ചറിയുക",
+    "objectiveEn": "Show multiplication as repeated addition",
+    "steps": [
+      "മുട്ടകൾ തുല്യ കൂട്ടങ്ങളായി വയ്ക്കുക",
+      "കൂട്ടങ്ങൾ എണ്ണി ആകെ കണ്ടെത്തുക",
+      "രണ്ട് നിരകളിൽ അഞ്ചു വീതവും അഞ്ചു നിരകളിൽ രണ്ടു വീതവും ക്രമീകരിക്കുക",
+      "കടയിലെ വിൽപ്പന അഭിനയിച്ച് ആകെ തുക കണ്ടെത്തുക"
+    ],
+    "materials": [
+      "മുട്ട",
+      "ട്രേ",
+      "ചാർട്ട്",
+      "പേപ്പർ",
+      "പെൻസിൽ"
+    ],
+    "criterion": "Shows that two groups of five total ten.",
+    "transfer": "Arrange equal groups of counters.",
+    "followUpMl": "ദിവസത്തെ പ്രവർത്തനങ്ങളും സമയവും രേഖപ്പെടുത്തുക",
+    "familyMl": "സമാന വസ്തുക്കൾ തുല്യ കൂട്ടങ്ങളാക്കുക",
+    "objectiveBullet": 2,
+    "bulletCount": 4,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 1,
+        "skill": "count",
+        "objectiveMl": "റോമൻ അക്കങ്ങളുള്ള ഘടികാരത്തിൽ സമയം നോക്കുക",
+        "objectiveEn": "Read a Roman numeral clock",
+        "criterion": "Indicates the time shown on a clock with Roman numerals.",
+        "transfer": "Read a second clock face."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 3,
+        "skill": "quantity",
+        "objectiveMl": "അളവിന്റെ ഏകകം കണ്ടെത്തുക",
+        "objectiveEn": "Identify measurement units",
+        "criterion": "Selects an appropriate unit for a given quantity.",
+        "transfer": "Identify a unit on packaging."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 4,
+        "skill": "daily",
+        "objectiveMl": "വിൽപ്പനയിൽ കണക്കുപയോഗിക്കുക",
+        "objectiveEn": "Practise a sale",
+        "criterion": "Uses quantity and price in a pretend egg sale.",
+        "transfer": "Repeat with another product."
+      }
+    ]
+  },
+  {
+    "id": "M04A01",
+    "moduleId": 4,
+    "titleMl": "വേഷപ്പകർച്ച",
+    "titleEn": "Role play",
+    "hours": 6,
+    "first": 81,
+    "last": 86,
+    "skill": "cooperation",
+    "objectiveMl": "ഒത്തൊരുമയോടെ പ്രവർത്തിക്കുക",
+    "objectiveEn": "Cooperate in a role play",
+    "steps": [
+      "മുഖംമൂടികൾ ഉപയോഗിച്ച് കഥാപാത്രങ്ങളെ പരിചയപ്പെടുത്തുക",
+      "കൂട്ടുകാരോടൊപ്പം നാടകം അവതരിപ്പിക്കുക",
+      "കഥയിൽ സഹായം ആവശ്യമുള്ള ജീവിയെ കണ്ടെത്തുക",
+      "സഹായിക്കുന്ന രംഗം കൂട്ടുകാരോടൊപ്പം അവതരിപ്പിക്കുക"
+    ],
+    "materials": [
+      "മുഖംമൂടികൾ",
+      "ചിരട്ട",
+      "ചകിരി"
+    ],
+    "criterion": "Contributes an agreed action to a group scene.",
+    "transfer": "Share a role in a classroom skit.",
+    "followUpMl": "ജീവിസംരക്ഷണ പോസ്റ്റർ തയ്യാറാക്കുക",
+    "familyMl": "ജീവികൾ കഥാപാത്രങ്ങളായ കഥകൾ ശേഖരിക്കുക",
+    "objectiveBullet": 1,
+    "bulletCount": 2,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 2,
+        "skill": "communication",
+        "objectiveMl": "പരിസ്ഥിതി സംരക്ഷണം നാടകത്തിലൂടെ അവതരിപ്പിക്കുക",
+        "objectiveEn": "Show environmental awareness",
+        "criterion": "Identifies a scene showing how to protect nature.",
+        "transfer": "Suggest a protective action in the schoolyard."
+      }
+    ]
+  },
+  {
+    "id": "M04A02",
+    "moduleId": 4,
+    "titleMl": "ഭൂമിയിലെ അവകാശികൾ",
+    "titleEn": "Sharing the Earth",
+    "hours": 5,
+    "first": 87,
+    "last": 91,
+    "skill": "choice",
+    "objectiveMl": "ജീവികളോടുള്ള കരുണ പ്രകടിപ്പിക്കുക",
+    "objectiveEn": "Identify a caring action towards an animal",
+    "steps": [
+      "ജീവികളുടെ ബുദ്ധിമുട്ടുകൾ ചർച്ച ചെയ്യുക",
+      "സഹായിക്കാനുള്ള വഴി നിർദേശിക്കുക",
+      "ഒരു വാർത്തയിൽ ജീവി നേരിട്ട പ്രശ്നം കണ്ടെത്തുക",
+      "പരിഹാരം നിർദേശിച്ച് ഒരു ചെറിയ സന്ദേശം തയ്യാറാക്കുക"
+    ],
+    "materials": [
+      "കാർഡ്ബോർഡ്",
+      "പേപ്പർ കപ്പുകൾ",
+      "പന്തുകൾ",
+      "ബലൂണുകൾ"
+    ],
+    "criterion": "Suggests a caring action in a pictured situation.",
+    "transfer": "Choose a way to help in a different scenario.",
+    "followUpMl": "ജീവികളെക്കുറിച്ചുള്ള വാർത്തകൾ ശേഖരിക്കുക",
+    "familyMl": "വളർത്തുജീവികളുടെ പരിചരണം കുടുംബത്തോടൊപ്പം നിരീക്ഷിക്കുക",
+    "objectiveBullet": 1,
+    "bulletCount": 3,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 2,
+        "skill": "communication",
+        "objectiveMl": "വാർത്ത വായിച്ച് അഭിപ്രായം അറിയിക്കുക",
+        "objectiveEn": "Discuss a news item",
+        "criterion": "Contributes one relevant idea from an animal news story.",
+        "transfer": "Compose a short message about another story."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 3,
+        "skill": "choice",
+        "objectiveMl": "പരിസ്ഥിതി സംരക്ഷണത്തിൽ പങ്കാളിയാകുക",
+        "objectiveEn": "Identify a personal environmental responsibility",
+        "criterion": "Chooses one conservation action they could take.",
+        "transfer": "Select a role in a class project."
+      }
+    ]
+  },
+  {
+    "id": "M04A03",
+    "moduleId": 4,
+    "titleMl": "ഒന്നിച്ചൊരു സദ്യ",
+    "titleEn": "A feast together",
+    "hours": 3,
+    "first": 92,
+    "last": 93,
+    "skill": "communication",
+    "objectiveMl": "അതിഥികളെ സ്വീകരിക്കുക",
+    "objectiveEn": "Welcome a guest",
+    "steps": [
+      "സദ്യയുടെ ചുമതലകൾ പങ്കിടുക",
+      "അതിഥിയെ സ്വീകരിക്കുക",
+      "വിഭവങ്ങളുടെ ചിത്രങ്ങൾ ഇലയിൽ ക്രമീകരിക്കുക",
+      "സഹായിച്ച കൂട്ടുകാരന് നന്ദി അറിയിക്കുക"
+    ],
+    "materials": [
+      "ഇലകൾ",
+      "കുടിവെള്ളം",
+      "ഗ്ലാസുകൾ",
+      "പേപ്പർ"
+    ],
+    "criterion": "Greets a guest by a chosen communication method.",
+    "transfer": "Welcome a visitor to class.",
+    "followUpMl": "ഇഷ്ടവിഭവത്തിന്റെ പാചകക്കുറിപ്പ് തയ്യാറാക്കുക",
+    "familyMl": "വിഭവം തയ്യാറാക്കുന്ന ക്രമം കുടുംബത്തോടൊപ്പം വിവരിക്കുക",
+    "objectiveBullet": 2,
+    "bulletCount": 4,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 1,
+        "skill": "cooperation",
+        "objectiveMl": "സദ്യയുടെ ഉത്തരവാദിത്തങ്ങൾ പങ്കിടുക",
+        "objectiveEn": "Share hosting duties",
+        "criterion": "Completes an agreed role alongside a peer.",
+        "transfer": "Share a task at another gathering."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 2,
+        "skill": "communication",
+        "objectiveMl": "നന്ദി പ്രകടിപ്പിക്കുക",
+        "objectiveEn": "Thank another person",
+        "criterion": "Expresses thanks in a chosen communication mode.",
+        "transfer": "Thank a helper in another setting."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 3,
+        "skill": "sequence",
+        "objectiveMl": "വിഭവങ്ങൾ തിരിച്ചറിഞ്ഞ് ക്രമീകരിക്കുക",
+        "objectiveEn": "Identify and arrange dishes",
+        "criterion": "Places identified dishes according to a model.",
+        "transfer": "Set out a different meal using cards."
+      },
+      {
+        "suffix": "O05",
+        "objectiveBullet": 4,
+        "skill": "communication",
+        "objectiveMl": "സ്വന്തം അനുഭവം പങ്കിടുക",
+        "objectiveEn": "Reflect on participation",
+        "criterion": "Describes a contribution they chose to make. Do not score confidence.",
+        "transfer": "Reflect on another shared activity."
+      }
+    ]
+  },
+  {
+    "id": "M05A01",
+    "moduleId": 5,
+    "titleMl": "വിഷബാധയും പ്രഥമശുശ്രൂഷയും",
+    "titleEn": "Poisoning and first aid",
+    "hours": 5,
+    "first": 95,
+    "last": 99,
+    "skill": "safety",
+    "objectiveMl": "അപകടസാധ്യത തിരിച്ചറിയുക",
+    "objectiveEn": "Recognise a potentially dangerous situation",
+    "steps": [
+      "അധ്യാപകനോടൊപ്പം കഥ ചർച്ച ചെയ്യുക",
+      "അപകടസാഹചര്യം തിരിച്ചറിയുക",
+      "സഹായം നൽകാൻ കഴിയുന്ന മുതിർന്ന ആളെ കണ്ടെത്തുക",
+      "സഹായം ആവശ്യപ്പെടുന്നത് അഭിനയിക്കുക"
+    ],
+    "materials": [
+      "പേപ്പർ",
+      "ചാർട്ട്",
+      "പെൻസിൽ"
+    ],
+    "criterion": "Indicates when to seek adult help in a supervised pretend scenario.",
+    "transfer": "Identify a trusted adult at school.",
+    "followUpMl": "അപകടസാഹചര്യങ്ങൾ അധ്യാപകനോടൊപ്പം ചർച്ച ചെയ്യുക",
+    "familyMl": "സഹായം ചോദിക്കുന്ന വിധം പരിശീലിക്കുക",
+    "objectiveBullet": 2,
+    "bulletCount": 2,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 1,
+        "skill": "safety",
+        "objectiveMl": "പ്രഥമശുശ്രൂഷയെക്കുറിച്ച് അറിയുക",
+        "objectiveEn": "Recognise the purpose of first aid",
+        "criterion": "Indicates the need for trained help in an educator-reviewed role play.",
+        "transfer": "Identify whom to ask in a different supervised scenario."
+      }
+    ]
+  },
+  {
+    "id": "M05A02",
+    "moduleId": 5,
+    "titleMl": "സുരക്ഷിതത്വവും പോഷണവും",
+    "titleEn": "Safety and nutrition",
+    "hours": 5,
+    "first": 100,
+    "last": 103,
+    "skill": "daily",
+    "objectiveMl": "കാലാവധി തീയതി കണ്ടെത്തുക",
+    "objectiveEn": "Locate the expiry date on packaging",
+    "steps": [
+      "പാൽ പാക്കറ്റ് നിരീക്ഷിക്കുക",
+      "കാലാവധി തീയതി കണ്ടെത്തുക",
+      "പാൽ ഉൽപ്പാദനം മുതൽ ഉപയോഗം വരെയുള്ള ചിത്രങ്ങൾ ക്രമീകരിക്കുക",
+      "മറ്റൊരു പാക്കറ്റിൽ തീയതി കണ്ടെത്തി കാണിക്കുക"
+    ],
+    "materials": [
+      "പാൽ പാക്കറ്റ്",
+      "പെൻസിൽ",
+      "ക്രയോൺ",
+      "പഴങ്ങൾ"
+    ],
+    "criterion": "Locates the expiry date on a food package.",
+    "transfer": "Locate it on a second label.",
+    "followUpMl": "പാലുൽപ്പന്നങ്ങളുടെ പട്ടിക തയ്യാറാക്കുക",
+    "familyMl": "കുടുംബത്തോടൊപ്പം ഒരു വിഭവത്തിന്റെ ചേരുവകൾ കണ്ടെത്തുക",
+    "objectiveBullet": 3,
+    "bulletCount": 4,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 1,
+        "skill": "sequence",
+        "objectiveMl": "പാൽ ഉൽപ്പാദനം മുതൽ ഉപയോഗം വരെ ക്രമീകരിക്കുക",
+        "objectiveEn": "Trace milk from production to use",
+        "criterion": "Orders pictures of milk production and distribution.",
+        "transfer": "Trace a second dairy product."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 2,
+        "skill": "safety",
+        "objectiveMl": "ഭക്ഷ്യസുരക്ഷയുടെ പ്രാധാന്യം പറയുക",
+        "objectiveEn": "Explain food safety",
+        "criterion": "Indicates why a package needs checking using a teacher-reviewed example.",
+        "transfer": "Find the information panel on another package."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 4,
+        "skill": "vocabulary",
+        "objectiveMl": "പാലിന്റെ പോഷകഗുണം തിരിച്ചറിയുക",
+        "objectiveEn": "Recognise a nutritional property of milk",
+        "criterion": "Identifies one property discussed in the lesson.",
+        "transfer": "Find it on a sample label."
+      }
+    ]
+  },
+  {
+    "id": "M06A01",
+    "moduleId": 6,
+    "titleMl": "മീൻ വളർത്തലും പരിപാലനവും",
+    "titleEn": "Caring for fish",
+    "hours": 5,
+    "first": 105,
+    "last": 108,
+    "skill": "sequence",
+    "objectiveMl": "മത്സ്യക്കുളം ഒരുക്കുന്ന വിധം മനസ്സിലാക്കുക",
+    "objectiveEn": "Describe fish pond preparation",
+    "steps": [
+      "കുളം ഒരുക്കുന്ന വിധം നിരീക്ഷിക്കുക",
+      "ഘട്ടങ്ങൾ ക്രമത്തിൽ അവതരിപ്പിക്കുക",
+      "കുളത്തിലെ ജലത്തിന്റെ ഗുണനിലവാരത്തെക്കുറിച്ചുള്ള ചാർട്ട് കാണുക",
+      "മത്സ്യത്തിന്റെ വളർച്ചയിലെ ഒരു മാറ്റം തീയതിയോടെ കുറിക്കുക"
+    ],
+    "materials": [
+      "ടാർപ്പായ",
+      "മണൽ",
+      "ഇഷ്ടിക",
+      "മത്സ്യത്തിന്റെ ചിത്രം"
+    ],
+    "criterion": "Orders illustrated stages of pond preparation.",
+    "transfer": "Identify a stage during a supervised visit.",
+    "followUpMl": "മത്സ്യവിൽപ്പനയ്ക്ക് അറിയിപ്പ് തയ്യാറാക്കുക",
+    "familyMl": "അലങ്കാരമത്സ്യങ്ങളുടെ പരിചരണം നിരീക്ഷിക്കുക",
+    "objectiveBullet": 1,
+    "bulletCount": 5,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 2,
+        "skill": "problem",
+        "objectiveMl": "ജലത്തിന്റെ ഗുണനിലവാരം തിരിച്ചറിയുക",
+        "objectiveEn": "Discuss water quality",
+        "criterion": "Identifies oxygen or pH as a factor in fish growth on a teacher chart.",
+        "transfer": "Locate a water-quality entry in a pond log."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 3,
+        "skill": "matching",
+        "objectiveMl": "ശുദ്ധജല മത്സ്യവും വാസസ്ഥലവും ബന്ധിപ്പിക്കുക",
+        "objectiveEn": "Identify freshwater fish habitats",
+        "criterion": "Pairs a freshwater fish with a suitable habitat.",
+        "transfer": "Choose a habitat for another example."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 4,
+        "skill": "daily",
+        "objectiveMl": "മത്സ്യകൃഷിയിലെ വരുമാനസാധ്യത കണ്ടെത്തുക",
+        "objectiveEn": "Recognise how a small farm earns income",
+        "criterion": "Identifies a product and a possible buyer.",
+        "transfer": "Plan a pretend market stall."
+      },
+      {
+        "suffix": "O05",
+        "objectiveBullet": 5,
+        "skill": "sequence",
+        "objectiveMl": "മത്സ്യത്തിന്റെ വളർച്ച രേഖപ്പെടുത്തുക",
+        "objectiveEn": "Record fish growth",
+        "criterion": "Enters a dated observation in a growth log.",
+        "transfer": "Compare entries on two dates."
+      }
+    ]
+  },
+  {
+    "id": "M06A02",
+    "moduleId": 6,
+    "titleMl": "മുട്ടയിൽ നിന്ന് കോഴിക്കുഞ്ഞിലേക്ക്",
+    "titleEn": "From egg to chick",
+    "hours": 6,
+    "first": 109,
+    "last": 112,
+    "skill": "sequence",
+    "objectiveMl": "വളർച്ചയുടെ ഘട്ടങ്ങൾ തിരിച്ചറിയുക",
+    "objectiveEn": "Identify stages of chick development",
+    "steps": [
+      "മുട്ട വിരിയുന്ന പ്രക്രിയ നിരീക്ഷിക്കുക",
+      "വളർച്ചയുടെ ഘട്ടങ്ങൾ ക്രമീകരിക്കുക",
+      "ദിവസം അനുസരിച്ച് ചിത്രങ്ങൾ നിരത്തുക",
+      "കോഴിക്കുഞ്ഞിന് ആവശ്യമായവയുടെ ചിത്രങ്ങൾ തിരഞ്ഞെടുക്കുക"
+    ],
+    "materials": [
+      "മുട്ട",
+      "കാർഡ്ബോർഡ് പെട്ടി",
+      "ടോർച്ച്",
+      "തെർമോമീറ്റർ"
+    ],
+    "criterion": "Orders observation pictures from egg to chick.",
+    "transfer": "Identify a stage in a new photograph.",
+    "followUpMl": "മുട്ട വിരിയുന്നത് നിരീക്ഷിച്ച അനുഭവം എഴുതുക",
+    "familyMl": "കോഴിവളർത്തലിലെ വരുമാനസാധ്യത ചർച്ച ചെയ്യുക",
+    "objectiveBullet": 2,
+    "bulletCount": 4,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 1,
+        "skill": "daily",
+        "objectiveMl": "കോഴിവളർത്തൽ ഒരു തൊഴിലായി പരിചയപ്പെടുക",
+        "objectiveEn": "Recognise poultry farming as work",
+        "criterion": "Names a task and product in poultry farming.",
+        "transfer": "Match another farm job to a product."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 3,
+        "skill": "sequence",
+        "objectiveMl": "മുട്ടയിലെ മാറ്റങ്ങൾ രേഖപ്പെടുത്തുക",
+        "objectiveEn": "Record observations during incubation",
+        "criterion": "Places a dated observation in a class record.",
+        "transfer": "Add the next observation from a photograph."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 4,
+        "skill": "matching",
+        "objectiveMl": "കോഴിക്കുഞ്ഞിന്റെ ആവശ്യങ്ങൾ തിരിച്ചറിയുക",
+        "objectiveEn": "Identify chick care needs",
+        "criterion": "Identifies warmth, food or protection on a teacher-supplied chart.",
+        "transfer": "Choose a care item in another picture."
+      }
+    ]
+  },
+  {
+    "id": "M06A03",
+    "moduleId": 6,
+    "titleMl": "കൈവിരുതിലെ കീ ചെയിനുകൾ",
+    "titleEn": "Handmade keychains",
+    "hours": 4,
+    "first": 113,
+    "last": 115,
+    "skill": "fine",
+    "objectiveMl": "നൂൽ ചുറ്റാൻ പഠിക്കുക",
+    "objectiveEn": "Wind thread for a keychain",
+    "steps": [
+      "ആവശ്യമായ സാമഗ്രികൾ തിരഞ്ഞെടുക്കുക",
+      "മാതൃക നോക്കി നൂൽ ചുറ്റുക",
+      "നിർമ്മാണക്രമം ചിത്രകാർഡുകളിൽ കാണിക്കുക",
+      "തയ്യാറാക്കിയ ഉൽപ്പന്നത്തിന്റെ ചെലവ് ചർച്ച ചെയ്യുക"
+    ],
+    "materials": [
+      "കാർഡ്ബോർഡ്",
+      "നൂൽ",
+      "മാർക്കർ",
+      "മുത്തുകൾ"
+    ],
+    "criterion": "Completes a demonstrated winding step.",
+    "transfer": "Repeat the step on a second keychain.",
+    "followUpMl": "കീ ചെയിൻ നിർമ്മാണക്രമം എഴുതുക",
+    "familyMl": "വ്യത്യസ്ത രൂപത്തിലുള്ള കീ ചെയിൻ ഉണ്ടാക്കുക",
+    "objectiveBullet": 3,
+    "bulletCount": 4,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 1,
+        "skill": "choice",
+        "objectiveMl": "വീണ്ടും ഉപയോഗിക്കാവുന്ന വസ്തു തിരഞ്ഞെടുക്കുക",
+        "objectiveEn": "Select reusable materials",
+        "criterion": "Selects a usable cardboard scrap for a craft.",
+        "transfer": "Find a second reuse for a scrap."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 2,
+        "skill": "daily",
+        "objectiveMl": "ഉൽപ്പന്നത്തിന്റെ സാമ്പത്തിക മൂല്യം തിരിച്ചറിയുക",
+        "objectiveEn": "Discuss costs and value",
+        "criterion": "Identifies a material cost for a handmade product.",
+        "transfer": "Compare two sample products."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 4,
+        "skill": "sequence",
+        "objectiveMl": "കീ ചെയിൻ നിർമ്മാണഘട്ടങ്ങൾ ക്രമീകരിക്കുക",
+        "objectiveEn": "Plan keychain production",
+        "criterion": "Orders the steps from material selection to a finished product.",
+        "transfer": "Use the sequence for another design."
+      }
+    ]
+  },
+  {
+    "id": "M07A01",
+    "moduleId": 7,
+    "titleMl": "ഡ്രീം ക്യാച്ചർ",
+    "titleEn": "Dreamcatcher",
+    "hours": 4,
+    "first": 117,
+    "last": 119,
+    "skill": "fine",
+    "objectiveMl": "ചരടിൽ മുത്തുകൾ കോർക്കുക",
+    "objectiveEn": "Thread beads for a dreamcatcher",
+    "steps": [
+      "മാതൃക നിരീക്ഷിക്കുക",
+      "ചരടിൽ മുത്തുകൾ കോർക്കുക",
+      "ഇഷ്ടമുള്ള നിറങ്ങൾ തിരഞ്ഞെടുക്കുക",
+      "അധ്യാപകന്റെ സഹായത്തോടെ വളയിൽ നൂൽ ചുറ്റുക"
+    ],
+    "materials": [
+      "വള",
+      "നൂൽ",
+      "മുത്ത്",
+      "തൂവൽ",
+      "പശ"
+    ],
+    "criterion": "Threads a bead using an accessible grip.",
+    "transfer": "Use the same skill in another supervised craft.",
+    "followUpMl": "തൂവലുകളുടെ ചിത്രങ്ങൾ ചേർത്ത് പതിപ്പ് തയ്യാറാക്കുക",
+    "familyMl": "തൂവലിന്റെ രൂപം ഉപയോഗിച്ച് കരകൗശലവസ്തു ഉണ്ടാക്കുക",
+    "objectiveBullet": 3,
+    "bulletCount": 3,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 1,
+        "skill": "creative",
+        "objectiveMl": "സ്വന്തമായി രൂപകൽപ്പന ചെയ്യുക",
+        "objectiveEn": "Create an original design",
+        "criterion": "Chooses a colour combination or arrangement for the hoop.",
+        "transfer": "Design a second hanging decoration."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 2,
+        "skill": "instructions",
+        "objectiveMl": "മാതൃക പിന്തുടർന്ന് നൂൽ ചുറ്റുക",
+        "objectiveEn": "Maintain a winding pattern",
+        "criterion": "Resumes the demonstrated pattern at the next position. Record actions only.",
+        "transfer": "Follow a different pattern card."
+      }
+    ]
+  },
+  {
+    "id": "M07A02",
+    "moduleId": 7,
+    "titleMl": "ആടാം പാടാം",
+    "titleEn": "Sing and dance",
+    "hours": 3,
+    "first": 120,
+    "last": 122,
+    "skill": "creative",
+    "objectiveMl": "സർഗാത്മകമായി പ്രകടിപ്പിക്കുക",
+    "objectiveEn": "Express an idea through song or movement",
+    "steps": [
+      "പാട്ട് കേൾക്കുക",
+      "ഇഷ്ടമുള്ള ചലനം അവതരിപ്പിക്കുക",
+      "പേപ്പർ പ്ലേറ്റിൽ ഇഷ്ടമുള്ള ജീവിയെ വരയ്ക്കുക",
+      "പാട്ടിലെ ഒരു വാക്ക് ഉപയോഗിച്ച് പുതിയ വരി ഉണ്ടാക്കുക"
+    ],
+    "materials": [
+      "പേപ്പർ പ്ലേറ്റ്",
+      "ചായം",
+      "ചാർട്ട്",
+      "പശ"
+    ],
+    "criterion": "Chooses a movement or vocal contribution to a song.",
+    "transfer": "Contribute to a group performance.",
+    "followUpMl": "മറ്റൊരു ജീവിയെക്കുറിച്ച് കവിത ഉണ്ടാക്കുക",
+    "familyMl": "പഴയ പൊതികൾ ഉപയോഗിച്ച് പാവ ഉണ്ടാക്കുക",
+    "objectiveBullet": 1,
+    "bulletCount": 3,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 2,
+        "skill": "fine",
+        "objectiveMl": "പേപ്പർ പ്ലേറ്റ് അലങ്കരിക്കുക",
+        "objectiveEn": "Decorate a paper plate",
+        "criterion": "Applies colour to a chosen section using an accessible tool.",
+        "transfer": "Decorate another prop."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 2,
+        "skill": "gross",
+        "objectiveMl": "പാട്ടിനൊപ്പം ചലിക്കുക",
+        "objectiveEn": "Move with a song",
+        "criterion": "Repeats a chosen movement to the beat.",
+        "transfer": "Try the movement with a different rhythm."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 3,
+        "skill": "vocabulary",
+        "objectiveMl": "പാട്ടിലെ വാക്കുകൾ ഉപയോഗിക്കുക",
+        "objectiveEn": "Use words from the song",
+        "criterion": "Uses one song word in a new phrase or symbol sequence.",
+        "transfer": "Create a line about a different animal."
+      }
+    ]
+  },
+  {
+    "id": "M07A03",
+    "moduleId": 7,
+    "titleMl": "കരകൗശല വിസ്മയം",
+    "titleEn": "Handicrafts",
+    "hours": 5,
+    "first": 123,
+    "last": 126,
+    "skill": "creative",
+    "objectiveMl": "പാഴ് വസ്തുക്കൾ കൊണ്ട് മാതൃക ഉണ്ടാക്കുക",
+    "objectiveEn": "Construct a model from reused materials",
+    "steps": [
+      "ആമയുടെ രൂപം നിരീക്ഷിക്കുക",
+      "ചിരട്ട കൊണ്ട് ആമയുടെ മാതൃക ഉണ്ടാക്കുക",
+      "ആമയുടെ പുറന്തോടിന്റെ സ്ഥാനം മാതൃകയിൽ കാണിക്കുക",
+      "ആമയുടെയും ട്രോഫിയുടെയും മാതൃകകളിലെ വ്യത്യാസം പറയുക"
+    ],
+    "materials": [
+      "ചിരട്ട",
+      "ചായം",
+      "കളിമണ്ണ്",
+      "മാർക്കർ",
+      "ബ്രഷ്"
+    ],
+    "criterion": "Chooses a reused material for a model part.",
+    "transfer": "Select materials for a different model.",
+    "followUpMl": "ആമയും ട്രോഫിയും നിർമ്മിക്കുന്ന ക്രമം രേഖപ്പെടുത്തുക",
+    "familyMl": "വീട്ടിലെ പാഴ് വസ്തു ഉപയോഗിച്ച് മറ്റൊരു മാതൃക ഉണ്ടാക്കുക",
+    "objectiveBullet": 3,
+    "bulletCount": 3,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 1,
+        "skill": "visual",
+        "objectiveMl": "ആമയുടെയും ട്രോഫിയുടെയും ഭാഗങ്ങൾ കണ്ടെത്തുക",
+        "objectiveEn": "Recognise model structures",
+        "criterion": "Matches a turtle or trophy part to its position on the model.",
+        "transfer": "Identify the corresponding part on a different model."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 2,
+        "skill": "fine",
+        "objectiveMl": "മാതൃകയുടെ ഭാഗങ്ങൾ ചേർക്കുക",
+        "objectiveEn": "Assemble a craft model",
+        "criterion": "Positions a prepared piece using a chosen grip or support.",
+        "transfer": "Place another piece on a different model."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 3,
+        "skill": "communication",
+        "objectiveMl": "പുനരുപയോഗത്തിന്റെ പ്രാധാന്യം പറയുക",
+        "objectiveEn": "Explain reuse and waste reduction",
+        "criterion": "Indicates how reusing a shell reduces waste.",
+        "transfer": "Explain the reuse of a bottle."
+      }
+    ]
+  },
+  {
+    "id": "M08A01",
+    "moduleId": 8,
+    "titleMl": "ഓടാം ചാടാം",
+    "titleEn": "Run and jump",
+    "hours": 7,
+    "first": 128,
+    "last": 131,
+    "skill": "gross",
+    "objectiveMl": "സംഘമായി കളികളിൽ പങ്കെടുക്കുക",
+    "objectiveEn": "Participate in a group movement game",
+    "steps": [
+      "അധ്യാപകൻ കളി കാണിക്കുക",
+      "സ്വന്തം ഊഴത്തിൽ ചലനം ചെയ്യുക",
+      "കളിയുടെ തുടക്കവും അവസാനവും സൂചിപ്പിക്കുന്ന അടയാളം തിരഞ്ഞെടുക്കുക",
+      "റിലേയിൽ അടുത്ത കൂട്ടുകാരന് അവസരം നൽകുക"
+    ],
+    "materials": [
+      "റിലേ സ്റ്റിക്ക്",
+      "പന്ത്",
+      "ചാക്ക്",
+      "നിറക്കടലാസ്"
+    ],
+    "criterion": "Performs an agreed accessible movement on a turn.",
+    "transfer": "Take a turn in a different group game.",
+    "followUpMl": "ഒരു നാടൻ കളിയുടെ വിവരണം തയ്യാറാക്കുക",
+    "familyMl": "കളിയുടെ നിയമങ്ങൾ കുടുംബാംഗങ്ങളോട് പറയുക",
+    "objectiveBullet": 1,
+    "bulletCount": 5,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 2,
+        "skill": "problem",
+        "objectiveMl": "കളിയുടെ തന്ത്രം തിരഞ്ഞെടുക്കുക",
+        "objectiveEn": "Choose a game strategy",
+        "criterion": "Chooses a route that follows the agreed rules.",
+        "transfer": "Plan another game route."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 3,
+        "skill": "instructions",
+        "objectiveMl": "കളിയിലെ സൂചനയ്ക്ക് അനുസരിച്ച് പ്രവർത്തിക്കുക",
+        "objectiveEn": "Respond to a game signal",
+        "criterion": "Responds to a chosen visual or spoken signal without a speed score.",
+        "transfer": "Use a different agreed signal."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 4,
+        "skill": "sequence",
+        "objectiveMl": "കളിയുടെ ക്രമം പിന്തുടരുക",
+        "objectiveEn": "Follow the play sequence",
+        "criterion": "Indicates which action comes next after a turn.",
+        "transfer": "Resume after a break."
+      },
+      {
+        "suffix": "O05",
+        "objectiveBullet": 5,
+        "skill": "cooperation",
+        "objectiveMl": "റിലേയിൽ സഹകരിക്കുക",
+        "objectiveEn": "Cooperate during a relay",
+        "criterion": "Passes the turn to a teammate in an accessible way.",
+        "transfer": "Hand over a role in another group game."
+      }
+    ]
+  },
+  {
+    "id": "M08A02",
+    "moduleId": 8,
+    "titleMl": "ആരോഗ്യം വ്യായാമത്തിലൂടെ",
+    "titleEn": "Health through exercise",
+    "hours": 5,
+    "first": 132,
+    "last": 137,
+    "skill": "gross",
+    "objectiveMl": "ശരീരത്തിന്റെ സന്തുലിതാവസ്ഥ പരിശീലിക്കുക",
+    "objectiveEn": "Practise balance through exercise",
+    "steps": [
+      "അധ്യാപകന്റെ മാതൃക നിരീക്ഷിക്കുക",
+      "അനുയോജ്യമായ ചലനം പരിശീലിക്കുക",
+      "അടുത്ത ചലനത്തിന്റെ ചിത്രം തിരഞ്ഞെടുക്കുക",
+      "ഇടവേള വേണമെങ്കിൽ അറിയിക്കുക"
+    ],
+    "materials": [
+      "പായ",
+      "ചലനങ്ങളുടെ ചിത്രങ്ങൾ"
+    ],
+    "criterion": "Demonstrates a teacher-selected adapted balance exercise.",
+    "transfer": "Repeat during a supervised routine.",
+    "followUpMl": "അധ്യാപകൻ നിർദേശിച്ച ചലനങ്ങൾ ആവർത്തിക്കുക",
+    "familyMl": "അനുയോജ്യമായ അഭ്യാസത്തിൽ കുടുംബത്തോടൊപ്പം പങ്കെടുക്കുക",
+    "objectiveBullet": 1,
+    "bulletCount": 4,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 2,
+        "skill": "gross",
+        "objectiveMl": "അനുയോജ്യമായ വ്യായാമം ആവർത്തിക്കുക",
+        "objectiveEn": "Practise strength and endurance",
+        "criterion": "Repeats an educator-adapted movement within chosen limits.",
+        "transfer": "Repeat in another supervised session."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 3,
+        "skill": "instructions",
+        "objectiveMl": "അഭ്യാസത്തിലെ സൂചന പിന്തുടരുക",
+        "objectiveEn": "Follow exercise cues",
+        "criterion": "Uses a cue to move to the next step. Do not infer attention.",
+        "transfer": "Follow another sequence with the same supports."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 4,
+        "skill": "choice",
+        "objectiveMl": "വിശ്രമരീതി തിരഞ്ഞെടുക്കുക",
+        "objectiveEn": "Choose a relaxation activity",
+        "criterion": "Expresses a choice to rest, continue or stop. Never score stress.",
+        "transfer": "Choose a break option in another routine."
+      }
+    ]
+  },
+  {
+    "id": "M09A01",
+    "moduleId": 9,
+    "titleMl": "അനിമൽ ക്യൂ ആർ കോഡ് വേട്ട",
+    "titleEn": "Animal QR hunt",
+    "hours": 4,
+    "first": 139,
+    "last": 142,
+    "skill": "digital",
+    "objectiveMl": "ക്യൂ ആർ കോഡ് സ്കാൻ ചെയ്യുക",
+    "objectiveEn": "Retrieve information using a QR code",
+    "steps": [
+      "അധ്യാപകൻ സ്കാൻ ചെയ്യുന്നത് കാണിക്കുക",
+      "കോഡ് സ്കാൻ ചെയ്ത് ജീവിയുടെ വിവരം കണ്ടെത്തുക",
+      "കോഡിൽ നിന്ന് ലഭിച്ച ഒരു വിവരം രേഖപ്പെടുത്തുക",
+      "കൂട്ടുകാരനുമായി വിവരം പങ്കുവയ്ക്കുക"
+    ],
+    "materials": [
+      "ടാബ്‌ലെറ്റ്",
+      "ക്യൂ ആർ കോഡ്",
+      "മൃഗങ്ങളുടെ ചിത്രങ്ങൾ"
+    ],
+    "criterion": "Opens an approved animal resource by scanning its code.",
+    "transfer": "Scan a different teacher-provided code.",
+    "followUpMl": "കോഡ് നിർമ്മിക്കുന്ന ക്രമം എഴുതുക",
+    "familyMl": "അധ്യാപകൻ നൽകിയ വസ്തുക്കൾ ഉപയോഗിച്ച് മറ്റൊരു കോഡ് പരീക്ഷിക്കുക",
+    "objectiveBullet": 1,
+    "bulletCount": 4,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 2,
+        "skill": "vocabulary",
+        "objectiveMl": "ജീവിയെക്കുറിച്ചുള്ള വിവരം കണ്ടെത്തുക",
+        "objectiveEn": "Identify an animal fact",
+        "criterion": "Retrieves one fact from the displayed resource.",
+        "transfer": "Find a fact about a different animal."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 3,
+        "skill": "digital",
+        "objectiveMl": "ഡിജിറ്റൽ വിവരങ്ങൾ ശേഖരിക്കുക",
+        "objectiveEn": "Organise digital information",
+        "criterion": "Selects and saves an animal fact in a teacher-provided folder.",
+        "transfer": "Save a second item in the correct folder."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 4,
+        "skill": "cooperation",
+        "objectiveMl": "കൂട്ടായി വിവരങ്ങൾ കണ്ടെത്തുക",
+        "objectiveEn": "Solve a search task together",
+        "criterion": "Shares a clue or a search result with a partner.",
+        "transfer": "Swap roles on the next search."
+      }
+    ]
+  },
+  {
+    "id": "M09A02",
+    "moduleId": 9,
+    "titleMl": "ഡിജിറ്റൽ വിവരങ്ങൾ",
+    "titleEn": "Digital information",
+    "hours": 3,
+    "first": 142,
+    "last": 144,
+    "skill": "digital",
+    "objectiveMl": "വിവരങ്ങൾ ചിത്രങ്ങളിലൂടെ അവതരിപ്പിക്കുക",
+    "objectiveEn": "Represent information visually",
+    "steps": [
+      "കഥയ്ക്ക് അനുയോജ്യമായ ചിത്രങ്ങൾ തിരഞ്ഞെടുക്കുക",
+      "ചിത്രങ്ങൾ ക്രമപ്പെടുത്തി കഥ അവതരിപ്പിക്കുക",
+      "അധ്യാപകൻ നൽകിയ ചിത്രങ്ങളിൽ നിന്ന് കഥയുടെ തുടക്കം തിരഞ്ഞെടുക്കുക",
+      "മറ്റൊരു അവസാനം സങ്കൽപ്പിച്ച് ചിത്രം ചേർക്കുക"
+    ],
+    "materials": [
+      "ടാബ്‌ലെറ്റ്",
+      "ചിത്രങ്ങൾ",
+      "ചിത്രകഥയുടെ മാതൃക"
+    ],
+    "criterion": "Orders digital illustrations to convey an event.",
+    "transfer": "Illustrate a class experience.",
+    "followUpMl": "പുതിയ ചിത്രകഥ തയ്യാറാക്കുക",
+    "familyMl": "ചിത്രങ്ങൾ ചേർത്ത് സ്ലൈഡ് ഷോ തയ്യാറാക്കുക",
+    "objectiveBullet": 2,
+    "bulletCount": 3,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 1,
+        "skill": "digital",
+        "objectiveMl": "ഡിജിറ്റൽ ഉപകരണം ഉപയോഗിക്കുക",
+        "objectiveEn": "Operate a digital tool",
+        "criterion": "Opens an approved story file and selects an illustration.",
+        "transfer": "Open a second story file."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 3,
+        "skill": "creative",
+        "objectiveMl": "സ്വന്തമായി ചിത്രകഥ രൂപപ്പെടുത്തുക",
+        "objectiveEn": "Create an illustrated story",
+        "criterion": "Chooses a different scene or ending for the story.",
+        "transfer": "Make a new story from familiar pictures."
+      }
+    ]
+  },
+  {
+    "id": "M09A03",
+    "moduleId": 9,
+    "titleMl": "ബേർഡ് ഫീഡർ",
+    "titleEn": "Bird feeder",
+    "hours": 3,
+    "first": 145,
+    "last": 147,
+    "skill": "creative",
+    "objectiveMl": "പുനരുപയോഗ വസ്തുക്കൾ കൊണ്ട് പക്ഷികൾക്ക് ഭക്ഷണപാത്രം നിർമ്മിക്കുക",
+    "objectiveEn": "Make a bird feeder using reused materials",
+    "steps": [
+      "പുനരുപയോഗിക്കാവുന്ന വസ്തു തിരഞ്ഞെടുക്കുക",
+      "അധ്യാപകനോടൊപ്പം ഭക്ഷണപാത്രം നിർമ്മിക്കുക",
+      "അധ്യാപകൻ തയ്യാറാക്കിയ ഭാഗങ്ങൾ തിരിച്ചറിയുക",
+      "പക്ഷികൾ വന്നോ എന്ന് നിരീക്ഷിച്ച് രേഖപ്പെടുത്തുക"
+    ],
+    "materials": [
+      "ഒഴിഞ്ഞ പ്ലാസ്റ്റിക് കുപ്പി",
+      "ചരട്",
+      "അധ്യാപകൻ തയ്യാറാക്കിയ ഭാഗങ്ങൾ"
+    ],
+    "criterion": "Contributes a supervised step to making a bird feeder.",
+    "transfer": "Identify another object that can be reused.",
+    "followUpMl": "നിർമ്മാണ അനുഭവം രേഖപ്പെടുത്തുക",
+    "familyMl": "വീട്ടിൽ പക്ഷികളെ നിരീക്ഷിക്കുക",
+    "objectiveBullet": 2,
+    "bulletCount": 3,
+    "additional": [
+      {
+        "suffix": "O02",
+        "objectiveBullet": 1,
+        "skill": "communication",
+        "objectiveMl": "പക്ഷിസംരക്ഷണത്തിന്റെ പ്രാധാന്യം പറയുക",
+        "objectiveEn": "Explain bird protection",
+        "criterion": "Communicates a reason to protect local birds.",
+        "transfer": "Identify a bird-friendly feature near school."
+      },
+      {
+        "suffix": "O03",
+        "objectiveBullet": 3,
+        "skill": "fine",
+        "objectiveMl": "ഭക്ഷണപാത്രത്തിന്റെ ഭാഗങ്ങൾ ചേർക്കുക",
+        "objectiveEn": "Assemble a prepared feeder part",
+        "criterion": "Positions one prepared part during a supervised demonstration.",
+        "transfer": "Help assemble a different model."
+      },
+      {
+        "suffix": "O04",
+        "objectiveBullet": 3,
+        "skill": "visual",
+        "objectiveMl": "പക്ഷികളുടെ വരവ് നിരീക്ഷിക്കുക",
+        "objectiveEn": "Observe feeder visits",
+        "criterion": "Records an observed visit or records that no visit was seen.",
+        "transfer": "Compare observations on another day."
+      }
+    ]
+  }
+]
